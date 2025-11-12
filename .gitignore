@@ -1,0 +1,22 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore large data/models if any
+*.dll
+*.lib
+*.pkl
+*.h5
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+*.log
